@@ -1,6 +1,6 @@
-# DE:
+# Installation
 
-## Installation
+## DE:
 
     1. Copper-Rework-x.jar runterladen
 
@@ -25,9 +25,7 @@
 
 ***
 
-# EN
-
-## installation
+## EN:
     
     1. download Copper-Rework-x.jar
     2. In Curseforge, create Modpack, Minecraft Version 1.21.10, Fabric, Modloader Version 0.17.3 or newer
