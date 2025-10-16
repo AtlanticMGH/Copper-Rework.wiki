@@ -35,3 +35,27 @@
     4. play
 
 
+***
+
+# Crafting recipes
+
+### Flyingcharm
+
+<img width="300" height="150" alt="Bildschirmfoto_20251016_213605" src="https://github.com/user-attachments/assets/5eba6b13-4661-4797-b26f-b1784bab9ae5" />
+
+### Armorcharm
+
+<img width="300" height="150" alt="Bildschirmfoto_20251016_213633" src="https://github.com/user-attachments/assets/4d464eae-49a8-4e05-9787-59f5c4938312" />
+
+### Speedcharm
+
+<img width="300" height="150" alt="Bildschirmfoto_20251016_213725" src="https://github.com/user-attachments/assets/5d46223b-30c7-4882-943a-a0bf656f628c" />
+
+### Watercharm
+
+<img width="300" height="150" alt="Bildschirmfoto_20251016_213740" src="https://github.com/user-attachments/assets/16a1c349-9832-4bce-a516-82d8c1beb99a" />
+
+
+
+
+
