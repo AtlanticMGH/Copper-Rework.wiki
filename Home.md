@@ -2,10 +2,7 @@
 
 ## DE:
 
-    1. Copper-Rework-x.jar runterladen
-
-<img width="575" height="165" alt="grafik" src="https://github.com/user-attachments/assets/6e3eb28a-8a2a-42a2-b53a-132f5b3f7c29" />
-<img width="550" height="200" alt="grafik" src="https://github.com/user-attachments/assets/40abe9eb-79df-46b6-9eb7-98d3de10db0e" />
+    1. Auf release klicken, und dann bei dem neusten, die Copper-Rework-x.jar anklicken
 
     2. In Curseforge, Modpack erstellen, Minecraft Version 1.21.10, Fabric, Modloader Version 0.17.3 oder neuer
 <img width="500" height="150" alt="grafik" src="https://github.com/user-attachments/assets/d8855ab0-2aaf-4219-91c6-9241aad0c068" />
@@ -27,7 +24,7 @@
 
 ## EN:
     
-    1. download Copper-Rework-x.jar
+    1. click on releases, click on the newest Copper-Rework-x.jar
     2. In Curseforge, create Modpack, Minecraft Version 1.21.10, Fabric, Modloader Version 0.17.3 or newer
     3. 3 Dots -> open Folder -> mods -> paste Copper-Rework-x.jar here
     4. play
